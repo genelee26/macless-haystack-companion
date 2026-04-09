@@ -1,0 +1,10 @@
+{
+  "domain": "findmy_ble",
+  "name": "Macless Haystack Companion",
+  "version": "1.0.0",
+  "documentation": "https://github.com/genelee26/macless-haystack-companion",
+  "issue_tracker": "https://github.com/genelee26/macless-haystack-companion/issues",
+  "dependencies": ["bluetooth"],
+  "codeowners": ["@genelee26"],
+  "iot_class": "local_push"
+}

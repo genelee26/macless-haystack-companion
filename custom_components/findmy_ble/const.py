@@ -1,0 +1,5 @@
+DOMAIN = "findmy_ble"
+APPLE_MFG_ID = 0x004C
+FINDMY_TYPE = 0x12
+DEFAULT_TIMEOUT = 600  # seconds
+SIGNAL_UPDATE = f"{DOMAIN}_update_{{}}"
